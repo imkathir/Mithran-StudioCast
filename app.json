@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "StudioCast",
+    "slug": "studiocast",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0F172A",
+    "platforms": ["web"],
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "StudioCast",
+      "shortName": "StudioCast",
+      "themeColor": "#0F172A",
+      "backgroundColor": "#0F172A"
+    },
+    "experiments": {
+      "baseUrl": "./"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "StudioCast",
+  "description": "Cross-platform 1080p 30fps screen and webcam Picture-in-Picture video recording studio with live canvas compositing, Web Audio mixing, and Electron desktop capture.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
